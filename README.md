@@ -2,8 +2,7 @@
 
 **Evaluating the Effectiveness of SecureBERT and SMOTE for Vulnerability Severity Prediction on Imbalanced Datasets**
 
-This project explores the use of **domain-specific language models (SecureBERT)** and **data balancing techniques (SMOTE)** to improve the prediction of vulnerability severity levels from CVE descriptions. The work is based on our research accepted at **AAMAS 2025**.
-
+This project explores the use of **domain-specific language models (SecureBERT)** and **data balancing techniques (SMOTE)** to improve the prediction of vulnerability severity levels from CVE descriptions. 
 ---
 
 ## 📌 Abstract
@@ -75,8 +74,6 @@ jupyter notebook "Project's Code.ipynb"
 ## 📚 Reference
 This project is based on the paper:  
 **“Evaluating the Effectiveness of SecureBERT and SMOTE for Vulnerability Severity Prediction on Imbalanced Datasets”**  
-AAMAS 2025, Detroit, Michigan.
-
 ---
 
 ## ✨ Authors
